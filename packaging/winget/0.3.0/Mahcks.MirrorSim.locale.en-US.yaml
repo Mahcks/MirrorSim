@@ -1,0 +1,47 @@
+# Prepared for submission to microsoft/winget-pkgs
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Mahcks.MirrorSim
+PackageVersion: 0.3.0
+PackageLocale: en-US
+Publisher: Mahcks
+PublisherUrl: https://github.com/Mahcks
+PublisherSupportUrl: https://github.com/Mahcks/MirrorSim/issues
+PrivacyUrl: https://github.com/Mahcks/MirrorSim/blob/main/PRIVACY.md
+Author: Mahcks
+PackageName: MirrorSim
+PackageUrl: https://github.com/Mahcks/MirrorSim
+License: MIT
+LicenseUrl: https://github.com/Mahcks/MirrorSim/blob/v0.1.5/LICENSE
+Copyright: Copyright (c) 2026 Mahcks
+CopyrightUrl: https://github.com/Mahcks/MirrorSim/blob/v0.1.5/LICENSE
+ShortDescription: Mirror an iPhone to Windows over AirPlay with audio, recording, screenshots, and a presentation-ready device frame.
+Description: |-
+  MirrorSim is a free, open-source Windows app that mirrors an iPhone over AirPlay in a clean device frame.
+  It supports live audio, iPhone volume following, automatic orientation, screenshots, screen recordings, trusted devices, diagnostics, and automatic updates.
+Moniker: mirrorsim
+Tags:
+- airplay
+- ios
+- iphone
+- mirror
+- mirroring
+- receiver
+- recording
+- screen-mirroring
+- streaming
+ReleaseNotes: |-
+  v0.3.0 adds GIF export, device frame colors and backgrounds, and a more capable recorder with a countdown, pause and live file size. Recordings now save as MP4 by default and open with a working timeline in every player.
+  - GIF export: record looping GIFs at 15 fps, up to 960 px tall, without sound.
+  - Frames and backgrounds: black, silver, gold or blue phone frames on a solid color or gradient, with a live preview.
+  - Recording: optional countdown, pause and resume (Ctrl+P), live file size, and an optional volume normalizer.
+  - Saved MP4 and WebM recordings now have a seekable timeline, and long recordings no longer freeze the window while saving.
+  - Fixes recordings that saved empty or got stuck, and MP4 audio that was cut short after silence.
+  - Restyled Preferences and connect screens, AirPlayServer runtime v0.5.2, and dependency updates.
+ReleaseNotesUrl: https://github.com/Mahcks/MirrorSim/releases/tag/v0.3.0
+InstallationNotes: Open MirrorSim, start listening, then choose MirrorSim from Screen Mirroring in iPhone Control Center. The iPhone and PC must be on the same local network.
+Documentations:
+- DocumentLabel: Documentation
+  DocumentUrl: https://github.com/Mahcks/MirrorSim#readme
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
